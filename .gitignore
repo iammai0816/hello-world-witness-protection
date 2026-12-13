@@ -1,0 +1,9 @@
+kit/
+kit.tar.gz
+prompt.txt
+competition.json
+requirements.json
+claim.txt
+HANDOFF.md
+*.tar.gz
+__pycache__/
